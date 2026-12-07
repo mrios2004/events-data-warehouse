@@ -90,17 +90,11 @@ Combines match metadata with xG and *deep* statistics from a second source (join
 ├── README.md
 ├── LICENSE
 ├── sql/                 # physical model (DDL, dimension seeds)
-├── hop/                 # Apache Hop pipelines (.hpl) and workflow (.hwf)
-├── data/lookups/        # hand-built lookup CSVs (team names, player crosswalk, ...)
+├── ETL-Futbol/                 # Apache Hop pipelines (.hpl) and workflow (.hwf)
+├── CSV/        # hand-built lookup CSVs (team names, player crosswalk, ...)
+├── open-data   # datasources
 └── docs/img/            # screenshots and diagrams
 ```
-
-## How to run
-
-1. Create an empty PostgreSQL database and run the DDL in `sql/` (it drops and recreates the schema).
-2. Download the source data (see below) and place it where the Hop project expects it.
-3. Open the Hop project, create a connection to your database (use environment variables for credentials, never commit them) and set the file paths.
-4. Run the main workflow. After the load, check that `hecho_partido` has one row per match and that no foreign key is null.
 
 <!-- TODO: add Hop and PostgreSQL versions used, and the project/environment variables to set. -->
 
