@@ -1,0 +1,381 @@
+fecha,jornada,equipo_local,equipo_visitante,resultado,posesion_local,posesion_visitante,asistencia
+2015-08-29,Matchweek 2,Real Sociedad,Sporting Gijón,D,58,42,22478
+2015-09-19,Matchweek 4,Real Sociedad,Espanyol,L,51,49,17481
+2015-09-27,Matchweek 6,Real Sociedad,Athletic Club,D,47,53,26310
+2015-10-18,Matchweek 8,Real Sociedad,Atlético Madrid,L,58,42,25644
+2015-10-31,Matchweek 10,Real Sociedad,Celta Vigo,L,42,58,19927
+2015-11-21,Matchweek 12,Real Sociedad,Sevilla,W,61,39,19865
+2015-12-06,Matchweek 14,Real Sociedad,Eibar,W,65,35,23461
+2015-12-20,Matchweek 16,Real Sociedad,Villarreal,L,66,34,21949
+2016-01-10,Matchweek 19,Real Sociedad,Valencia,W,50,50,24217
+2016-01-16,Matchweek 20,Real Sociedad,Dep. La Coruña,D,64,36,16783
+2016-01-30,Matchweek 22,Real Sociedad,Real Betis,W,46,54,15877
+2016-02-14,Matchweek 24,Real Sociedad,Granada,W,49,52,19591
+2016-02-27,Matchweek 26,Real Sociedad,Málaga,D,58,42,12783
+2016-03-06,Matchweek 28,Real Sociedad,Levante,D,58,42,18620
+2016-03-19,Matchweek 30,Real Sociedad,Las Palmas,L,62,38,18952
+2016-04-09,Matchweek 32,Real Sociedad,Barcelona,W,26,74,27895
+2016-04-21,Matchweek 34,Real Sociedad,Getafe,L,60,40,14334
+2016-04-30,Matchweek 36,Real Sociedad,Real Madrid,L,45,55,26426
+2016-05-08,Matchweek 37,Real Sociedad,Rayo Vallecano,W,38,62,18873
+2015-08-28,Matchweek 2,Villarreal,Espanyol,W,57,43,17650
+2015-09-20,Matchweek 4,Villarreal,Athletic Club,W,46,54,19832
+2015-09-26,Matchweek 6,Villarreal,Atlético Madrid,W,48,52,20087
+2015-10-18,Matchweek 8,Villarreal,Celta Vigo,L,33,67,18219
+2015-10-31,Matchweek 10,Villarreal,Sevilla,W,52,48,16730
+2015-11-22,Matchweek 12,Villarreal,Eibar,D,58,42,16770
+2015-12-06,Matchweek 14,Villarreal,Rayo Vallecano,W,46,54,16101
+2015-12-13,Matchweek 15,Villarreal,Real Madrid,W,35,65,20468
+2015-12-31,Matchweek 17,Villarreal,Valencia,W,52,48,18526
+2016-01-10,Matchweek 19,Villarreal,Sporting Gijón,W,49,51,16705
+2016-01-16,Matchweek 20,Villarreal,Real Betis,D,50,50,16405
+2016-01-30,Matchweek 22,Villarreal,Granada,W,56,44,16062
+2016-02-13,Matchweek 24,Villarreal,Málaga,W,51,49,17142
+2016-02-28,Matchweek 26,Villarreal,Levante,W,51,49,16619
+2016-03-05,Matchweek 28,Villarreal,Las Palmas,L,57,43,15790
+2016-03-20,Matchweek 30,Villarreal,Barcelona,D,32,68,24398
+2016-04-10,Matchweek 32,Villarreal,Getafe,W,53,47,17570
+2016-04-24,Matchweek 35,Villarreal,Real Sociedad,D,40,60,17216
+2016-05-08,Matchweek 37,Villarreal,Dep. La Coruña,L,66,34,13247
+2015-08-24,Matchweek 1,Granada,Eibar,L,57,43,14795
+2015-09-13,Matchweek 3,Granada,Villarreal,L,56,44,13954
+2015-09-22,Matchweek 5,Granada,Real Sociedad,L,51,49,12668
+2015-10-03,Matchweek 7,Granada,Dep. La Coruña,D,53,47,14168
+2015-10-24,Matchweek 9,Granada,Real Betis,D,40,60,18293
+2015-11-22,Matchweek 12,Granada,Athletic Club,W,34,67,12979
+2015-12-05,Matchweek 14,Granada,Atlético Madrid,L,44,56,15872
+2015-12-20,Matchweek 16,Granada,Celta Vigo,L,49,51,14537
+2016-01-03,Matchweek 18,Granada,Sevilla,W,39,61,13469
+2016-01-23,Matchweek 21,Granada,Getafe,W,50,50,15448
+2016-02-07,Matchweek 23,Granada,Real Madrid,L,36,64,17060
+2016-02-21,Matchweek 25,Granada,Valencia,L,54,46,14735
+2016-03-03,Matchweek 27,Granada,Sporting Gijón,W,55,45,15441
+2016-03-14,Matchweek 29,Granada,Espanyol,D,41,59,16231
+2016-03-19,Matchweek 30,Granada,Rayo Vallecano,D,32,68,18848
+2016-04-08,Matchweek 32,Granada,Málaga,D,49,51,18979
+2016-04-21,Matchweek 34,Granada,Levante,W,49,52,21131
+2016-04-30,Matchweek 36,Granada,Las Palmas,W,37,63,21291
+2016-05-14,Matchweek 38,Granada,Barcelona,L,34,66,21692
+2015-08-29,Matchweek 2,Real Madrid,Real Betis,W,69,31,70876
+2015-09-19,Matchweek 4,Real Madrid,Granada,W,67,33,71786
+2015-09-26,Matchweek 6,Real Madrid,Málaga,D,57,43,75361
+2015-10-17,Matchweek 8,Real Madrid,Levante,W,58,42,74779
+2015-10-31,Matchweek 10,Real Madrid,Las Palmas,W,53,48,72387
+2015-11-21,Matchweek 12,Real Madrid,Barcelona,L,41,59,80500
+2015-12-05,Matchweek 14,Real Madrid,Getafe,W,62,38,64897
+2015-12-20,Matchweek 16,Real Madrid,Rayo Vallecano,W,50,50,61564
+2015-12-30,Matchweek 17,Real Madrid,Real Sociedad,W,50,50,69896
+2016-01-09,Matchweek 19,Real Madrid,Dep. La Coruña,W,53,47,71267
+2016-01-17,Matchweek 20,Real Madrid,Sporting Gijón,W,67,33,70365
+2016-01-31,Matchweek 22,Real Madrid,Espanyol,W,68,32,65768
+2016-02-13,Matchweek 24,Real Madrid,Athletic Club,W,60,40,77364
+2016-02-27,Matchweek 26,Real Madrid,Atlético Madrid,L,69,31,79436
+2016-03-05,Matchweek 28,Real Madrid,Celta Vigo,W,56,44,68467
+2016-03-20,Matchweek 30,Real Madrid,Sevilla,W,63,37,72976
+2016-04-09,Matchweek 32,Real Madrid,Eibar,W,61,39,70689
+2016-04-20,Matchweek 34,Real Madrid,Villarreal,W,61,39,62678
+2016-05-08,Matchweek 37,Real Madrid,Valencia,W,47,53,72987
+2015-08-29,Matchweek 2,Barcelona,Málaga,W,75,25,80812
+2015-09-20,Matchweek 4,Barcelona,Levante,W,70,30,76013
+2015-09-26,Matchweek 6,Barcelona,Las Palmas,W,67,33,74196
+2015-10-17,Matchweek 8,Barcelona,Rayo Vallecano,W,45,55,75472
+2015-10-25,Matchweek 9,Barcelona,Eibar,W,69,31,78228
+2015-11-08,Matchweek 11,Barcelona,Villarreal,W,64,36,74109
+2015-11-28,Matchweek 13,Barcelona,Real Sociedad,W,56,44,74020
+2015-12-12,Matchweek 15,Barcelona,Dep. La Coruña,D,69,31,67194
+2015-12-30,Matchweek 17,Barcelona,Real Betis,W,63,38,83630
+2016-01-09,Matchweek 19,Barcelona,Granada,W,67,34,70720
+2016-01-17,Matchweek 20,Barcelona,Athletic Club,W,77,24,68019
+2016-01-30,Matchweek 22,Barcelona,Atlético Madrid,W,71,29,94990
+2016-02-14,Matchweek 24,Barcelona,Celta Vigo,W,64,37,72580
+2016-02-28,Matchweek 26,Barcelona,Sevilla,W,68,32,79684
+2016-03-12,Matchweek 29,Barcelona,Getafe,W,70,30,87533
+2016-04-02,Matchweek 31,Barcelona,Real Madrid,L,68,32,3665
+2016-04-17,Matchweek 33,Barcelona,Valencia,L,69,31,88667
+2016-04-23,Matchweek 35,Barcelona,Sporting Gijón,W,72,28,77299
+2016-05-08,Matchweek 37,Barcelona,Espanyol,W,68,33,91610
+2015-08-23,Matchweek 1,Sporting Gijón,Real Madrid,D,36,64,28105
+2015-09-12,Matchweek 3,Sporting Gijón,Valencia,L,40,60,23206
+2015-09-27,Matchweek 6,Sporting Gijón,Real Betis,L,56,44,23250
+2015-10-19,Matchweek 8,Sporting Gijón,Granada,D,67,33,19905
+2015-11-01,Matchweek 10,Sporting Gijón,Málaga,W,36,64,22506
+2015-11-22,Matchweek 12,Sporting Gijón,Levante,L,51,49,19870
+2015-12-06,Matchweek 14,Sporting Gijón,Las Palmas,W,33,67,22665
+2016-01-04,Matchweek 18,Sporting Gijón,Getafe,L,46,54,20948
+2016-01-22,Matchweek 21,Sporting Gijón,Real Sociedad,W,43,57,23320
+2016-02-06,Matchweek 23,Sporting Gijón,Dep. La Coruña,D,45,55,21690
+2016-02-12,Matchweek 24,Sporting Gijón,Rayo Vallecano,D,38,62,21987
+2016-02-17,Matchweek 16,Sporting Gijón,Barcelona,L,22,78,28140
+2016-02-27,Matchweek 26,Sporting Gijón,Espanyol,L,54,46,22555
+2016-03-06,Matchweek 28,Sporting Gijón,Athletic Club,L,46,54,23605
+2016-03-19,Matchweek 30,Sporting Gijón,Atlético Madrid,W,62,38,24860
+2016-04-10,Matchweek 32,Sporting Gijón,Celta Vigo,L,41,59,24163
+2016-04-20,Matchweek 34,Sporting Gijón,Sevilla,W,47,53,22985
+2016-04-29,Matchweek 36,Sporting Gijón,Eibar,W,45,55,26035
+2016-05-15,Matchweek 38,Sporting Gijón,Villarreal,W,52,48,27834
+2015-08-22,Matchweek 1,Atlético Madrid,Las Palmas,W,62,38,45107
+2015-09-12,Matchweek 3,Atlético Madrid,Barcelona,L,31,69,53491
+2015-09-22,Matchweek 5,Atlético Madrid,Getafe,W,54,46,41152
+2015-10-04,Matchweek 7,Atlético Madrid,Real Madrid,D,46,54,53079
+2015-10-25,Matchweek 9,Atlético Madrid,Valencia,W,50,50,47075
+2015-11-08,Matchweek 11,Atlético Madrid,Sporting Gijón,W,72,28,49323
+2015-11-28,Matchweek 13,Atlético Madrid,Espanyol,W,52,48,44893
+2015-12-13,Matchweek 15,Atlético Madrid,Athletic Club,W,47,53,50137
+2016-01-02,Matchweek 18,Atlético Madrid,Levante,W,56,44,43417
+2016-01-24,Matchweek 21,Atlético Madrid,Sevilla,D,70,30,52793
+2016-02-06,Matchweek 23,Atlético Madrid,Eibar,W,53,47,45321
+2016-02-21,Matchweek 25,Atlético Madrid,Villarreal,D,60,40,45323
+2016-03-01,Matchweek 27,Atlético Madrid,Real Sociedad,W,53,47,35621
+2016-03-12,Matchweek 29,Atlético Madrid,Dep. La Coruña,W,52,48,44122
+2016-04-02,Matchweek 31,Atlético Madrid,Real Betis,W,50,50,50121
+2016-04-17,Matchweek 33,Atlético Madrid,Granada,W,56,44,51136
+2016-04-23,Matchweek 35,Atlético Madrid,Málaga,W,46,54,47621
+2016-04-30,Matchweek 36,Atlético Madrid,Rayo Vallecano,W,38,62,49263
+2016-05-14,Matchweek 38,Atlético Madrid,Celta Vigo,W,46,54,42139
+2015-08-29,Matchweek 2,Celta Vigo,Rayo Vallecano,W,65,35,17606
+2015-09-13,Matchweek 3,Celta Vigo,Las Palmas,D,68,32,19048
+2015-09-23,Matchweek 5,Celta Vigo,Barcelona,W,44,56,23311
+2015-10-02,Matchweek 7,Celta Vigo,Getafe,D,63,31,18154
+2015-10-24,Matchweek 9,Celta Vigo,Real Madrid,L,51,50,25494
+2015-11-07,Matchweek 11,Celta Vigo,Valencia,L,61,40,22131
+2015-11-28,Matchweek 13,Celta Vigo,Sporting Gijón,W,60,41,18039
+2015-12-12,Matchweek 15,Celta Vigo,Espanyol,W,52,49,17154
+2015-12-30,Matchweek 17,Celta Vigo,Athletic Club,L,65,36,19092
+2016-01-10,Matchweek 19,Celta Vigo,Atlético Madrid,L,56,44,13550
+2016-01-16,Matchweek 20,Celta Vigo,Levante,W,57,43,16943
+2016-02-07,Matchweek 23,Celta Vigo,Sevilla,D,74,26,16420
+2016-02-20,Matchweek 25,Celta Vigo,Eibar,W,64,37,14724
+2016-03-02,Matchweek 27,Celta Vigo,Villarreal,D,70,30,15372
+2016-03-12,Matchweek 29,Celta Vigo,Real Sociedad,W,43,57,17767
+2016-04-02,Matchweek 31,Celta Vigo,Dep. La Coruña,D,61,39,21253
+2016-04-16,Matchweek 33,Celta Vigo,Real Betis,D,66,34,14934
+2016-04-25,Matchweek 35,Celta Vigo,Granada,W,64,36,18224
+2016-05-08,Matchweek 37,Celta Vigo,Málaga,W,56,44,20040
+2015-08-22,Matchweek 1,Espanyol,Getafe,W,34,67,16248
+2015-09-12,Matchweek 3,Espanyol,Real Madrid,L,53,47,32155
+2015-09-22,Matchweek 5,Espanyol,Valencia,W,48,52,18231
+2015-10-03,Matchweek 7,Espanyol,Sporting Gijón,L,55,45,16947
+2015-11-01,Matchweek 10,Espanyol,Granada,D,58,42,18890
+2015-11-21,Matchweek 12,Espanyol,Málaga,W,42,59,13293
+2015-12-07,Matchweek 14,Espanyol,Levante,D,56,44,14875
+2015-12-19,Matchweek 16,Espanyol,Las Palmas,W,48,52,17121
+2016-01-02,Matchweek 18,Espanyol,Barcelona,D,27,73,28975
+2016-01-23,Matchweek 21,Espanyol,Villarreal,D,45,55,16251
+2016-02-08,Matchweek 23,Espanyol,Real Sociedad,L,65,35,14155
+2016-02-20,Matchweek 25,Espanyol,Dep. La Coruña,W,38,62,28455
+2016-03-03,Matchweek 27,Espanyol,Real Betis,L,53,47,23714
+2016-03-07,Matchweek 28,Espanyol,Rayo Vallecano,W,34,67,22638
+2016-03-20,Matchweek 30,Espanyol,Athletic Club,W,41,59,20753
+2016-04-09,Matchweek 32,Espanyol,Atlético Madrid,L,53,47,26338
+2016-04-19,Matchweek 34,Espanyol,Celta Vigo,D,39,62,14227
+2016-05-01,Matchweek 36,Espanyol,Sevilla,W,42,58,27654
+2016-05-15,Matchweek 38,Espanyol,Eibar,W,50,50,39381
+2015-08-30,Matchweek 2,Getafe,Granada,L,61,39,6000
+2015-09-18,Matchweek 4,Getafe,Málaga,W,39,61,5808
+2015-09-27,Matchweek 6,Getafe,Levante,W,58,42,5934
+2015-10-18,Matchweek 8,Getafe,Las Palmas,W,41,59,5875
+2015-10-31,Matchweek 10,Getafe,Barcelona,L,29,71,10089
+2015-11-23,Matchweek 12,Getafe,Rayo Vallecano,D,37,63,5088
+2015-11-29,Matchweek 13,Getafe,Villarreal,W,42,58,5903
+2015-12-11,Matchweek 15,Getafe,Real Sociedad,D,38,63,5567
+2015-12-30,Matchweek 17,Getafe,Dep. La Coruña,D,51,49,5667
+2016-01-09,Matchweek 19,Getafe,Real Betis,W,53,48,6940
+2016-01-17,Matchweek 20,Getafe,Espanyol,W,37,64,6540
+2016-01-30,Matchweek 22,Getafe,Athletic Club,L,58,42,9503
+2016-02-14,Matchweek 24,Getafe,Atlético Madrid,L,56,44,8512
+2016-02-27,Matchweek 26,Getafe,Celta Vigo,L,52,48,5652
+2016-03-05,Matchweek 28,Getafe,Sevilla,D,49,51,6754
+2016-03-18,Matchweek 30,Getafe,Eibar,D,43,57,6557
+2016-04-16,Matchweek 33,Getafe,Real Madrid,L,37,63,11401
+2016-04-24,Matchweek 35,Getafe,Valencia,D,41,59,11637
+2016-05-08,Matchweek 37,Getafe,Sporting Gijón,D,59,41,13028
+2015-08-23,Matchweek 1,Athletic Club,Barcelona,L,33,67,44737
+2015-09-13,Matchweek 3,Athletic Club,Getafe,W,54,46,39003
+2015-09-23,Matchweek 5,Athletic Club,Real Madrid,L,44,56,43387
+2015-10-04,Matchweek 7,Athletic Club,Valencia,W,50,50,41412
+2015-10-26,Matchweek 9,Athletic Club,Sporting Gijón,W,51,49,40477
+2015-11-08,Matchweek 11,Athletic Club,Espanyol,W,44,56,44082
+2015-12-06,Matchweek 14,Athletic Club,Málaga,D,45,55,41835
+2015-12-20,Matchweek 16,Athletic Club,Levante,W,53,47,39380
+2016-01-03,Matchweek 18,Athletic Club,Las Palmas,D,41,59,41474
+2016-01-24,Matchweek 21,Athletic Club,Eibar,W,55,45,43557
+2016-02-06,Matchweek 23,Athletic Club,Villarreal,D,61,39,40941
+2016-02-21,Matchweek 25,Athletic Club,Real Sociedad,L,61,40,47603
+2016-03-02,Matchweek 27,Athletic Club,Dep. La Coruña,W,55,45,37292
+2016-03-13,Matchweek 29,Athletic Club,Real Betis,W,49,51,42437
+2016-04-03,Matchweek 31,Athletic Club,Granada,D,54,46,40497
+2016-04-10,Matchweek 32,Athletic Club,Rayo Vallecano,W,44,56,37597
+2016-04-20,Matchweek 34,Athletic Club,Atlético Madrid,L,68,32,44474
+2016-05-01,Matchweek 36,Athletic Club,Celta Vigo,W,57,43,42362
+2016-05-14,Matchweek 38,Athletic Club,Sevilla,W,57,43,43876
+2015-08-30,Matchweek 2,Valencia,Dep. La Coruña,D,54,46,42000
+2015-09-19,Matchweek 4,Valencia,Real Betis,D,65,35,40560
+2015-09-25,Matchweek 6,Valencia,Granada,W,48,52,41124
+2015-10-17,Matchweek 8,Valencia,Málaga,W,50,51,35756
+2015-10-31,Matchweek 10,Valencia,Levante,W,60,41,39069
+2015-11-21,Matchweek 12,Valencia,Las Palmas,D,38,62,32078
+2015-12-05,Matchweek 14,Valencia,Barcelona,D,29,71,46799
+2015-12-19,Matchweek 16,Valencia,Getafe,D,61,39,31598
+2016-01-03,Matchweek 18,Valencia,Real Madrid,D,47,53,47185
+2016-01-17,Matchweek 20,Valencia,Rayo Vallecano,D,51,49,35042
+2016-01-31,Matchweek 22,Valencia,Sporting Gijón,L,63,37,35277
+2016-02-13,Matchweek 24,Valencia,Espanyol,W,58,42,34689
+2016-02-28,Matchweek 26,Valencia,Athletic Club,L,51,49,36576
+2016-03-06,Matchweek 28,Valencia,Atlético Madrid,L,45,56,40819
+2016-03-20,Matchweek 30,Valencia,Celta Vigo,L,48,52,32864
+2016-04-10,Matchweek 32,Valencia,Sevilla,W,50,50,41569
+2016-04-20,Matchweek 34,Valencia,Eibar,W,52,49,34309
+2016-05-01,Matchweek 36,Valencia,Villarreal,L,56,44,38283
+2016-05-13,Matchweek 38,Valencia,Real Sociedad,L,50,50,27732
+2015-08-22,Matchweek 1,Rayo Vallecano,Valencia,D,53,47,9608
+2015-09-14,Matchweek 3,Rayo Vallecano,Dep. La Coruña,L,64,36,12005
+2015-09-23,Matchweek 5,Rayo Vallecano,Sporting Gijón,W,64,36,11067
+2015-10-04,Matchweek 7,Rayo Vallecano,Real Betis,L,67,33,11820
+2015-10-23,Matchweek 9,Rayo Vallecano,Espanyol,W,67,33,10480
+2015-11-07,Matchweek 11,Rayo Vallecano,Granada,W,42,58,10142
+2015-11-29,Matchweek 13,Rayo Vallecano,Athletic Club,L,67,33,13100
+2015-12-13,Matchweek 15,Rayo Vallecano,Málaga,L,52,48,9423
+2015-12-30,Matchweek 17,Rayo Vallecano,Atlético Madrid,L,58,42,12315
+2016-01-03,Matchweek 18,Rayo Vallecano,Real Sociedad,D,44,56,10756
+2016-01-23,Matchweek 21,Rayo Vallecano,Celta Vigo,W,56,44,10780
+2016-02-06,Matchweek 23,Rayo Vallecano,Las Palmas,W,51,49,11565
+2016-02-21,Matchweek 25,Rayo Vallecano,Sevilla,D,62,38,12375
+2016-03-03,Matchweek 27,Rayo Vallecano,Barcelona,L,36,64,14430
+2016-03-12,Matchweek 29,Rayo Vallecano,Eibar,D,59,41,10567
+2016-04-01,Matchweek 31,Rayo Vallecano,Getafe,W,54,46,12715
+2016-04-17,Matchweek 33,Rayo Vallecano,Villarreal,W,64,37,12628
+2016-04-23,Matchweek 35,Rayo Vallecano,Real Madrid,L,39,61,13314
+2016-05-15,Matchweek 38,Rayo Vallecano,Levante,W,56,44,12547
+2015-08-21,Matchweek 1,Málaga,Sevilla,D,58,42,30372
+2015-09-13,Matchweek 3,Málaga,Eibar,D,52,48,19836
+2015-09-23,Matchweek 5,Málaga,Villarreal,L,59,42,18647
+2015-10-03,Matchweek 7,Málaga,Real Sociedad,W,36,64,17175
+2015-10-24,Matchweek 9,Málaga,Dep. La Coruña,W,49,51,20664
+2015-11-07,Matchweek 11,Málaga,Real Betis,L,57,43,23699
+2015-11-28,Matchweek 13,Málaga,Granada,D,44,56,22931
+2015-12-20,Matchweek 16,Málaga,Atlético Madrid,W,61,39,19086
+2016-01-02,Matchweek 18,Málaga,Celta Vigo,W,49,51,17635
+2016-01-23,Matchweek 21,Málaga,Barcelona,L,34,66,27559
+2016-02-05,Matchweek 23,Málaga,Getafe,W,45,55,20268
+2016-02-21,Matchweek 25,Málaga,Real Madrid,D,38,62,30372
+2016-03-02,Matchweek 27,Málaga,Valencia,L,46,54,20556
+2016-03-11,Matchweek 29,Málaga,Sporting Gijón,W,48,52,19297
+2016-04-03,Matchweek 31,Málaga,Espanyol,D,64,36,24234
+2016-04-17,Matchweek 33,Málaga,Athletic Club,L,47,53,25052
+2016-04-20,Matchweek 34,Málaga,Rayo Vallecano,D,51,49,13759
+2016-05-02,Matchweek 36,Málaga,Levante,W,58,42,17562
+2016-05-15,Matchweek 38,Málaga,Las Palmas,W,36,64,17913
+2015-08-30,Matchweek 2,Sevilla,Atlético Madrid,L,63,38,38976
+2015-09-20,Matchweek 4,Sevilla,Celta Vigo,L,45,55,35744
+2015-09-26,Matchweek 6,Sevilla,Rayo Vallecano,W,49,52,33709
+2015-10-03,Matchweek 7,Sevilla,Barcelona,W,37,63,39374
+2015-10-24,Matchweek 9,Sevilla,Getafe,W,57,43,34595
+2015-11-08,Matchweek 11,Sevilla,Real Madrid,W,45,55,40377
+2015-11-29,Matchweek 13,Sevilla,Valencia,W,62,38,34914
+2015-12-12,Matchweek 15,Sevilla,Sporting Gijón,W,71,29,29127
+2015-12-30,Matchweek 17,Sevilla,Espanyol,W,43,57,35544
+2016-01-09,Matchweek 19,Sevilla,Athletic Club,W,49,51,35388
+2016-01-16,Matchweek 20,Sevilla,Málaga,W,54,47,34371
+2016-01-31,Matchweek 22,Sevilla,Levante,W,47,53,33487
+2016-02-14,Matchweek 24,Sevilla,Las Palmas,W,53,47,34448
+2016-03-02,Matchweek 27,Sevilla,Eibar,W,53,47,29627
+2016-03-13,Matchweek 29,Sevilla,Villarreal,W,55,45,15918
+2016-04-03,Matchweek 31,Sevilla,Real Sociedad,L,65,35,32127
+2016-04-17,Matchweek 33,Sevilla,Dep. La Coruña,D,58,42,30390
+2016-04-24,Matchweek 35,Sevilla,Real Betis,W,56,45,39523
+2016-05-08,Matchweek 37,Sevilla,Granada,L,61,39,21915
+2015-08-23,Matchweek 1,Real Betis,Villarreal,D,66,34,38572
+2015-09-12,Matchweek 3,Real Betis,Real Sociedad,W,39,61,38768
+2015-09-24,Matchweek 5,Real Betis,Dep. La Coruña,L,60,40,37051
+2015-10-17,Matchweek 8,Real Betis,Espanyol,L,59,41,31652
+2015-11-01,Matchweek 10,Real Betis,Athletic Club,L,53,48,25872
+2015-11-22,Matchweek 12,Real Betis,Atlético Madrid,L,43,57,41976
+2015-12-05,Matchweek 14,Real Betis,Celta Vigo,D,60,40,33762
+2015-12-19,Matchweek 16,Real Betis,Sevilla,D,48,52,50073
+2016-01-03,Matchweek 18,Real Betis,Eibar,L,59,41,33609
+2016-01-24,Matchweek 21,Real Betis,Real Madrid,D,36,64,48111
+2016-02-07,Matchweek 23,Real Betis,Valencia,W,44,56,40228
+2016-02-20,Matchweek 25,Real Betis,Sporting Gijón,D,54,46,41345
+2016-02-27,Matchweek 26,Real Betis,Rayo Vallecano,D,40,60,35666
+2016-03-06,Matchweek 28,Real Betis,Granada,W,43,57,43174
+2016-03-19,Matchweek 30,Real Betis,Málaga,L,55,45,31371
+2016-04-09,Matchweek 32,Real Betis,Levante,W,52,49,37091
+2016-04-19,Matchweek 34,Real Betis,Las Palmas,W,50,50,30634
+2016-04-30,Matchweek 36,Real Betis,Barcelona,L,27,74,40467
+2016-05-15,Matchweek 38,Real Betis,Getafe,W,60,40,39381
+2015-08-30,Matchweek 2,Las Palmas,Levante,D,64,36,19057
+2015-09-20,Matchweek 4,Las Palmas,Rayo Vallecano,L,51,49,19324
+2015-09-23,Matchweek 5,Las Palmas,Sevilla,W,43,57,19733
+2015-10-03,Matchweek 7,Las Palmas,Eibar,L,62,38,18577
+2015-10-25,Matchweek 9,Las Palmas,Villarreal,D,59,41,18517
+2015-11-06,Matchweek 11,Las Palmas,Real Sociedad,W,46,54,18461
+2015-11-28,Matchweek 13,Las Palmas,Dep. La Coruña,L,67,33,19146
+2015-12-12,Matchweek 15,Las Palmas,Real Betis,W,65,35,16762
+2015-12-30,Matchweek 17,Las Palmas,Granada,W,60,40,18973
+2016-01-10,Matchweek 19,Las Palmas,Málaga,D,59,41,21760
+2016-01-17,Matchweek 20,Las Palmas,Atlético Madrid,L,59,41,28515
+2016-01-31,Matchweek 22,Las Palmas,Celta Vigo,W,58,42,18439
+2016-02-20,Matchweek 25,Las Palmas,Barcelona,L,47,53,26951
+2016-03-01,Matchweek 27,Las Palmas,Getafe,W,57,43,15819
+2016-03-13,Matchweek 29,Las Palmas,Real Madrid,L,52,48,25846
+2016-04-02,Matchweek 31,Las Palmas,Valencia,W,63,38,27041
+2016-04-16,Matchweek 33,Las Palmas,Sporting Gijón,D,56,44,25052
+2016-04-22,Matchweek 35,Las Palmas,Espanyol,W,62,38,19358
+2016-05-08,Matchweek 37,Las Palmas,Athletic Club,D,60,40,27410
+2015-08-22,Matchweek 1,Dep. La Coruña,Real Sociedad,D,58,42,23306
+2015-09-20,Matchweek 4,Dep. La Coruña,Sporting Gijón,L,62,38,25801
+2015-09-27,Matchweek 6,Dep. La Coruña,Espanyol,W,48,52,21753
+2015-10-18,Matchweek 8,Dep. La Coruña,Athletic Club,D,57,43,26239
+2015-10-30,Matchweek 10,Dep. La Coruña,Atlético Madrid,D,43,57,24608
+2015-11-21,Matchweek 12,Dep. La Coruña,Celta Vigo,W,39,61,30666
+2015-12-05,Matchweek 14,Dep. La Coruña,Sevilla,D,44,56,25013
+2015-12-19,Matchweek 16,Dep. La Coruña,Eibar,W,50,50,19281
+2016-01-03,Matchweek 18,Dep. La Coruña,Villarreal,L,54,46,23815
+2016-01-24,Matchweek 21,Dep. La Coruña,Valencia,D,48,52,23782
+2016-02-01,Matchweek 22,Dep. La Coruña,Rayo Vallecano,D,52,48,19055
+2016-02-13,Matchweek 24,Dep. La Coruña,Real Betis,D,56,44,17184
+2016-02-28,Matchweek 26,Dep. La Coruña,Granada,L,65,35,23616
+2016-03-05,Matchweek 28,Dep. La Coruña,Málaga,D,55,45,18446
+2016-03-19,Matchweek 30,Dep. La Coruña,Levante,W,53,47,24920
+2016-04-11,Matchweek 32,Dep. La Coruña,Las Palmas,L,39,61,21686
+2016-04-20,Matchweek 34,Dep. La Coruña,Barcelona,L,34,66,28956
+2016-05-01,Matchweek 36,Dep. La Coruña,Getafe,L,54,46,25007
+2016-05-14,Matchweek 38,Dep. La Coruña,Real Madrid,L,41,60,29017
+2015-08-23,Matchweek 1,Levante,Celta Vigo,L,29,71,11701
+2015-09-11,Matchweek 3,Levante,Sevilla,D,54,46,16568
+2015-09-23,Matchweek 5,Levante,Eibar,D,59,41,10929
+2015-10-04,Matchweek 7,Levante,Villarreal,W,48,52,20038
+2015-10-25,Matchweek 9,Levante,Real Sociedad,L,58,43,14270
+2015-11-07,Matchweek 11,Levante,Dep. La Coruña,D,54,46,13771
+2015-11-27,Matchweek 13,Levante,Real Betis,L,57,43,13957
+2015-12-12,Matchweek 15,Levante,Granada,L,52,48,12466
+2015-12-30,Matchweek 17,Levante,Málaga,L,43,57,12094
+2016-01-09,Matchweek 19,Levante,Rayo Vallecano,W,44,56,10589
+2016-01-25,Matchweek 21,Levante,Las Palmas,W,30,70,13155
+2016-02-07,Matchweek 23,Levante,Barcelona,L,30,70,22638
+2016-02-19,Matchweek 25,Levante,Getafe,W,47,53,13665
+2016-03-02,Matchweek 27,Levante,Real Madrid,L,47,53,19725
+2016-03-13,Matchweek 29,Levante,Valencia,W,46,55,18191
+2016-04-04,Matchweek 31,Levante,Sporting Gijón,D,54,46,11302
+2016-04-15,Matchweek 33,Levante,Espanyol,W,51,49,16192
+2016-04-24,Matchweek 35,Levante,Athletic Club,D,36,65,15263
+2016-05-08,Matchweek 37,Levante,Atlético Madrid,W,55,45,12054
+2015-08-30,Matchweek 2,Eibar,Athletic Club,W,43,57,5509
+2015-09-19,Matchweek 4,Eibar,Atlético Madrid,L,41,59,5126
+2015-09-26,Matchweek 6,Eibar,Celta Vigo,D,34,66,4880
+2015-10-17,Matchweek 8,Eibar,Sevilla,D,42,58,5568
+2015-11-01,Matchweek 10,Eibar,Rayo Vallecano,W,38,62,5353
+2015-11-07,Matchweek 11,Eibar,Getafe,W,44,56,5327
+2015-11-29,Matchweek 13,Eibar,Real Madrid,L,39,61,5892
+2015-12-13,Matchweek 15,Eibar,Valencia,D,51,49,5182
+2015-12-30,Matchweek 17,Eibar,Sporting Gijón,W,55,45,5471
+2016-01-10,Matchweek 19,Eibar,Espanyol,W,52,48,4587
+2016-01-18,Matchweek 20,Eibar,Granada,W,54,46,4215
+2016-01-30,Matchweek 22,Eibar,Málaga,L,57,43,5249
+2016-02-14,Matchweek 24,Eibar,Levante,W,47,53,4766
+2016-02-26,Matchweek 26,Eibar,Las Palmas,L,51,49,5112
+2016-03-06,Matchweek 28,Eibar,Barcelona,L,31,69,6100
+2016-04-03,Matchweek 31,Eibar,Villarreal,L,52,48,5176
+2016-04-16,Matchweek 33,Eibar,Real Sociedad,W,44,57,5801
+2016-04-23,Matchweek 35,Eibar,Dep. La Coruña,D,48,52,4606
+2016-05-08,Matchweek 37,Eibar,Real Betis,D,59,41,5165
