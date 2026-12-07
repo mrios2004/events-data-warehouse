@@ -1,14 +1,26 @@
 # Match Events Data Warehouse
 
-A dimensional data warehouse built from match event data coming from several independent sources, loaded with an **Apache Hop** ETL into **PostgreSQL**. It was developed as a Bachelor's thesis project (Computer Engineering, University of A Coruña).
+A dimensional data warehouse that integrates match event data from several independent sources, loaded with an **Apache Hop** ETL into **PostgreSQL**. It is the implementation part of a Bachelor's thesis (Computer Engineering, Information Systems track, University of A Coruña).
 
-The project covers the whole chain: source analysis, dimensional modelling (DFM → logical → physical), a dependency-ordered ETL, history tracking with **SCD Type 2**, and the data-quality work needed to integrate sources that share no common keys.
+> **Thesis title:** *Design, implementation and exploitation of a data warehouse for the analysis of plays in football matches.*
+
+## Context and goals
+
+The warehouse is meant to analyse **how a player behaves over a match and over a season**, so that coaches and technical staff can produce player reports and follow a player's evolution. The thesis sets out to:
+
+1. Design a dimensional model (DFM) that stores matches, plays (events) and players.
+2. Integrate data from external sources through ETL processes.
+3. Add advanced performance metrics (expected goals, *deep* completions).
+4. Allow player analysis at match and season level.
+5. Exploit the warehouse with interactive BI dashboards (Power BI).
+
+This repository covers goals 1–4 (modelling, physical implementation and ETL). Goal 5 is listed under [Status](#status).
 
 ## Highlights
 
 - **Two fact tables at different grains**: one row per match (`hecho_partido`) and one row per in-match event (`hecho_jugada_partido`).
-- **Slowly changing dimensions**: SCD1 (referee, manager) and SCD2 (team, stadium, competition, player) with `version`, `fecha_inicio`, `fecha_fin`.
-- **Junk dimension** (`dim_junk_jugada`) for low-cardinality event flags, **role-playing dimensions** (own/rival team, home/away team, start/end coordinate) and **degenerate dimension** (`cod_partido`).
+- **Slowly changing dimensions**: SCD1 (referee, manager) and SCD2 (team, stadium, competition, player) with `version`, `fecha_inicio`, `fecha_fin`. For players, SCD2 keeps the history of the market valuation, which is what makes season-level evolution analysable.
+- **Junk dimension** (`dim_junk_jugada`) for low-cardinality event flags, **role-playing dimensions** (own/rival team, home/away team, start/end coordinate) and a **degenerate dimension** (`cod_partido`).
 - **Entity resolution across sources**: a hand-curated player crosswalk (StatsBomb ↔ Transfermarkt) and a team-name equivalence table (StatsBomb ↔ Understat).
 - **Fact tables are not linked to each other**: they only share conformed dimensions, as dimensional modelling prescribes.
 
@@ -18,16 +30,19 @@ The project covers the whole chain: source analysis, dimensional modelling (DFM 
 
 ```
  StatsBomb (events, matches) ─┐
- Transfermarkt (players,      ├──►  Apache Hop pipelines  ──►  PostgreSQL DW
+ Transfermarkt (players,      ├──►  Apache Hop pipelines  ──►  PostgreSQL DW  ──►  BI (planned)
    valuations)                │      (dimensions → facts)       (star schema)
  Understat (xG, deep) ────────┤
  Hand-made lookup CSVs ───────┘
 ```
 
-<!-- TODO: add the DFM and the logical/physical model diagrams here:
-![Dimensional Fact Model](docs/img/dfm.png)
-![Physical model](docs/img/physical_model.png)
--->
+### Dimensional Fact Model
+
+![Dimensional Fact Model](docs/img/DFM_TFG_Futbol_V21.png)
+
+### Physical model
+
+![Physical model](docs/img/digLogicoV9.png)
 
 ## Dimensional model
 
@@ -44,7 +59,7 @@ The project covers the whole chain: source analysis, dimensional modelling (DFM 
 | `hecho_partido` | Fact | One row per match: goals, xG, deep completions, possession, result flags, number of events, duration (min) |
 | `hecho_jugada_partido` | Fact | One row per event: instant, player, position, start/end coordinate, own/rival team, outcome, xG |
 
-The full DDL is in [`sql/`](sql/).
+The full database creation script (DDL) is in [`scripts/`](scripts/).
 
 ## Design decisions
 
@@ -58,6 +73,8 @@ The full DDL is in [`sql/`](sql/).
 - **Derived match measures.** `num_eventos` and `duracion` (minutes, last event) in `hecho_partido` are aggregated from the already-loaded event fact.
 
 ## ETL
+
+The ETL follows an iterative approach: each pipeline is built, loaded on a subset, validated (row counts, null checks, foreign-key coverage) and adjusted before the full load.
 
 ### Orchestration
 
@@ -89,18 +106,33 @@ Combines match metadata with xG and *deep* statistics from a second source (join
 .
 ├── README.md
 ├── LICENSE
-├── sql/                 # physical model (DDL, dimension seeds)
-├── ETL-Futbol/                 # Apache Hop pipelines (.hpl) and workflow (.hwf)
-├── CSV/        # hand-built lookup CSVs (team names, player crosswalk, ...)
-├── open-data   # datasources
-└── docs/img/            # screenshots and diagrams
+├── scripts/             # database creation script (DDL, dimension seeds)
+├── ETL-Futbol/          # Apache Hop pipelines (.hpl) and workflow (.hwf)
+├── CSV/                 # hand-built lookup CSVs (team names, player crosswalk, ...)
+├── open-data            # data sources
+└── docs/                # model diagrams (DFM, physical model) and screenshots (docs/img/)
 ```
+
+## How to run
+
+1. Run ./run.sh script in `scripts/` (it drops and recreates the schema, so never run it on a database that already holds data).
+2. Download the source data (see below) and place it where the Hop project expects it.
+3. Open the Hop project, create a connection to your database (use environment variables for credentials, never commit them) and set the file paths.
+4. Run the main workflow. After the load, check that `hecho_partido` has one row per match and that no foreign key is null.
 
 <!-- TODO: add Hop and PostgreSQL versions used, and the project/environment variables to set. -->
 
 ## Example queries
 
-<!-- TODO: add 3-4 analytical queries with their results (e.g. xG vs goals per team, events per pitch zone, SCD2 history of a player). -->
+<!-- TODO: add 3-4 analytical queries with their results (e.g. xG vs goals per team, events per pitch zone, valuation history of a player through the season). -->
+
+## Status
+
+- [x] Dimensional model (DFM, logical and physical)
+- [x] ETL for all dimensions and both fact tables
+- [ ] Validation queries and example analyses
+- [ ] BI dashboards (Power BI)
+- [ ] Thesis report
 
 ## Known limitations
 
@@ -122,4 +154,4 @@ MIT, see [LICENSE](LICENSE).
 
 ## Author
 
-Manuel Rios Rodriguez
+Manuel Rios Rodriguez — Computer Engineering, University of A Coruña.
